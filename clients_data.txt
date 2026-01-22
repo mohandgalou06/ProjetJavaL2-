@@ -1,0 +1,9 @@
+8
+1;tch;rayane;AM,A1,A2,B
+2;galou;moumouh;AM,A1,A2,A
+3;sas;sas;AM,A1,A2
+4;SA;SA;AM,A1,A2
+5;sa;sa;AM,A1,A2
+6;sa;sa;AM,A1,A2,B,A
+7;galou;moumouh;AM,A1,A2,B,A
+8;ghelani;samir;AM,A1,A2

@@ -1,0 +1,13 @@
+12
+1;Vespa GTS 300;20.0;true
+2;Nmax;111.0;true
+3;Yamaha MT-07;0.0;true
+4;Kymco AK 550;0.0;true
+5;Vespa GTS 300;80.0;true
+6;Nmax;0.0;true
+7;Yamaha MT-07;0.0;true
+8;Kymco AK 550;0.0;true
+9;Vespa GTS 300;0.0;true
+10;Nmax;0.0;true
+11;Yamaha MT-07;0.0;true
+12;Kymco AK 550;0.0;true
